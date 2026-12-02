@@ -1,0 +1,27 @@
+{
+  "name": "ai-interview-secure-proctor",
+  "version": "1.0.0",
+  "description": "Desktop proctoring client for AI interview platform",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "active-win": "^9.0.0",
+    "axios": "^1.18.1",
+    "ps-list": "^9.0.0",
+    "systeminformation": "^5.31.12"
+  },
+  "devDependencies": {
+    "electron": "^43.0.0",
+    "electron-builder": "latest"
+  },
+  "build": {
+    "appId": "com.aiinterview.secureproctor",
+    "productName": "AI Interview Secure Proctor",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}

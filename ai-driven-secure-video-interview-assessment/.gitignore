@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# Uploads/artifacts
+uploads/
+*.mp4
+*.wav
+*.mp3
+ai_service/artifacts/*.pt
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/

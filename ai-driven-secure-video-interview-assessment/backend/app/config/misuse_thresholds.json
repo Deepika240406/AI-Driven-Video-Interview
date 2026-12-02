@@ -1,0 +1,114 @@
+{
+  "core_behavior_classifier": {
+    "suspicious_confidence_threshold": 0.75,
+    "penalty": 3,
+    "severity": "HIGH"
+  },
+  "face_visibility": {
+    "no_face_seconds": {
+      "threshold": 5.0,
+      "penalty": 2,
+      "severity": "MEDIUM"
+    },
+    "poor_lighting_seconds": {
+      "threshold": 10.0,
+      "penalty": 1,
+      "severity": "LOW"
+    },
+    "low_brightness": 58.0
+  },
+  "eye_gaze": {
+    "consecutive_look_away_seconds": {
+      "threshold": 3.0,
+      "penalty": 1,
+      "severity": "LOW"
+    },
+    "rolling_window_seconds": 10.0,
+    "rolling_look_away_ratio": {
+      "threshold": 0.6,
+      "penalty": 2,
+      "severity": "MEDIUM"
+    },
+    "total_look_away_ratio": {
+      "threshold": 0.7,
+      "penalty": 5,
+      "severity": "HIGH"
+    }
+  },
+  "blink_rate": {
+    "window_seconds": 60.0,
+    "low_warning_min_bpm": 8.0,
+    "normal_min_bpm": 12.0,
+    "normal_max_bpm": 20.0,
+    "extreme_high_bpm": 30.0,
+    "mild_penalty": 1,
+    "extreme_penalty": 2
+  },
+  "head_pose": {
+    "yaw_degrees": 30.0,
+    "turn_count_per_minute": 5,
+    "turn_penalty": 2,
+    "sideways_duration_seconds": 5.0,
+    "sideways_penalty": 3
+  },
+  "head_rigidity": {
+    "low_variance_threshold": 2.0,
+    "mild_duration_seconds": 15.0,
+    "high_duration_seconds": 30.0,
+    "mild_penalty": 1,
+    "high_penalty": 2
+  },
+  "mobile_phone": {
+    "visible_duration_seconds": 2.0,
+    "first_penalty": 5,
+    "repeated_penalty": 8,
+    "repeated_count": 2,
+    "min_confidence": 0.45
+  },
+  "additional_person": {
+    "max_people": 1,
+    "penalty": 5,
+    "min_confidence": 0.65
+  },
+  "long_pause": {
+    "mild_seconds": 5.0,
+    "high_seconds": 10.0,
+    "mild_penalty": 1,
+    "high_penalty": 2
+  },
+  "background_noise": {
+    "mild_db": 45.0,
+    "high_db": 60.0,
+    "mild_penalty": 1,
+    "high_penalty": 2
+  },
+  "speech_consistency": {
+    "inconsistency_threshold": 0.7,
+    "repeated_count": 2,
+    "first_penalty": 3,
+    "repeated_penalty": 5
+  },
+  "response_delay": {
+    "mild_seconds": 8.0,
+    "high_seconds": 15.0,
+    "mild_penalty": 1,
+    "high_penalty": 2
+  },
+  "gaze_fixation": {
+    "fixed_external_duration_seconds": 12.0,
+    "penalty": 2
+  },
+  "lip_sync": {
+    "mild_offset_seconds": 0.3,
+    "high_offset_seconds": 0.5,
+    "mild_penalty": 3,
+    "high_penalty": 5
+  },
+  "browser_security": {
+    "tab_switch_penalty": 4,
+    "window_blur_penalty": 2,
+    "fullscreen_exit_penalty": 3,
+    "copy_paste_penalty": 2,
+    "severity": "HIGH"
+  }
+}

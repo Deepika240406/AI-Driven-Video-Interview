@@ -1,0 +1,47 @@
+{
+  "accuracy": 0.9972727272727273,
+  "f1_weighted": 0.9972726075357059,
+  "classification_report": {
+    "normal": {
+      "precision": 0.9965337954939342,
+      "recall": 0.9982638888888888,
+      "f1-score": 0.997398091934085,
+      "support": 576.0
+    },
+    "suspicious": {
+      "precision": 0.9980879541108987,
+      "recall": 0.9961832061068703,
+      "f1-score": 0.997134670487106,
+      "support": 524.0
+    },
+    "accuracy": 0.9972727272727273,
+    "macro avg": {
+      "precision": 0.9973108748024164,
+      "recall": 0.9972235474978796,
+      "f1-score": 0.9972663812105955,
+      "support": 1100.0
+    },
+    "weighted avg": {
+      "precision": 0.9972741401441975,
+      "recall": 0.9972727272727273,
+      "f1-score": 0.9972726075357059,
+      "support": 1100.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      575,
+      1
+    ],
+    [
+      2,
+      522
+    ]
+  ],
+  "best_params": {
+    "model__max_depth": null,
+    "model__n_estimators": 250
+  },
+  "feature_mode": "tabular",
+  "dataset": "Student Suspicious Behaviour Dataset"
+}
